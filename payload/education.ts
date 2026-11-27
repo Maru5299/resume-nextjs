@@ -5,16 +5,16 @@ const education: IEducation.Payload = {
 
   list: [
     {
-      title: 'University of Open Source',
-      subTitle: 'PhD in System Engineering (Honorary)',
-      startedAt: '1991-03',
-      // endedAt: '2010-02',
+      title: '충남대학교',
+      subTitle: 'Economics and Mathematics',
+      startedAt: '2018-03',
+      endedAt: '2025-08',
     },
     {
-      title: 'Antarctica High School',
+      title: '대전괴정고등학교',
       subTitle: 'Graduated',
-      startedAt: '1989-03',
-      endedAt: '1991-02',
+      startedAt: '2015-03',
+      endedAt: '2018-02',
     },
   ],
 };

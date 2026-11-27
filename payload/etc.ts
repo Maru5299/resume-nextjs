@@ -5,15 +5,10 @@ const etc: IEtc.Payload = {
 
   list: [
     {
-      title: 'Featured on SuperTuxKart',
-      subTitle: "Steve & Oliver Baker's",
-      startedAt: '2016-07',
-    },
-    {
-      title: "Biting Linus Torvalds' Foot",
-      subTitle: 'Australia National Zoo & Aquarium',
-      startedAt: '1993-07',
-      endedAt: '1993-08',
+      title: 'Military Service',
+      subTitle: '육군 11사단 9여단 128기보대대 만기전역',
+      startedAt: '2021-08',
+      endedAt: '2023-02',
     },
   ],
 };

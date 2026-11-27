@@ -1,16 +1,16 @@
 import { IArticle } from '../component/article/IArticle';
 
 const article: IArticle.Payload = {
-  disable: false,
+  disable: true,
 
   list: [
     {
-      content: 'Recipient of the "Open Source Hall of Fame" award in 2015.',
-      href: '#',
+      content: '19대 총장임용후보자 선거 입후보자에게 공약을 묻다',
+      href: 'https://press.cnu.ac.kr/news/articleView.html?idxno=15208',
     },
     {
-      content: 'Featured on the cover of "Linux Monthly" as the face of Linux (2016, 2018, 2020).',
-      href: '#',
+      content: '기숙사 공용세탁실 설치 논란',
+      href: 'https://press.cnu.ac.kr/news/articleView.html?idxno=14804',
     },
   ],
 };
